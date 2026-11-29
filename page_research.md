@@ -27,6 +27,7 @@ Concurrency Theory, Semantics of Programming Languages, Program Verification, Ty
 #### Future Events
 * [FSCD 2027](https://fscd-conference.org/): 12th International Conference on Formal Structures for Computation and Deduction (PC member)
 * [ECOOP 2027](https://2027.ecoop.org/): 41st European Conference on Object-Oriented Programming (PC member)
+* Workshop in Honour of Mariangiola Dezani, Simona Ronchi Della Rocca and Mario Coppo (participant)
 
 #### Recent and Past Events
 * [STARS 2026](https://stars-workshop.github.io/): First workshop on STAtic + Runtime verification Synergies (Contributed Talk)
